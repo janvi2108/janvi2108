@@ -1,3 +1,5 @@
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" height="45" width="45" alt="waving hand"/> I'm Janvi Gaba</h1>
+
 # 💫 About Me:
 💼 Former Intern at Thoughtsol Infotech Pvt. Ltd.<br>🎓 SheFi Scholar '25<br>🌏 Delegate at Harvard Project for Asian and International Relations '25<br>👑 Aspire Leader '25 – Harvard University<br>💻 Contributor at GirlScript Summer of Code '25<br>🛠️ Moderator @HackwithIndia<br>🤝 Student Partner at Internshala<br>👩‍💻 Women Techmakers Member & Cloud Innovator @ Google<br>🚀 Innovator at Google Cloud Skills Boost<br>✨ Always learning and open to collaboration!
 
